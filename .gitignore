@@ -1,0 +1,7 @@
+/.deps/
+/build/
+/build-*/
+/dist/
+/packaging/arch/src/
+/packaging/arch/pkg/
+/packaging/arch/*.tar.*

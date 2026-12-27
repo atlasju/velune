@@ -1,0 +1,129 @@
+--- a/common/global.h
++++ b/common/global.h
+@@ -5,6 +5,7 @@
+ // The only purpose of this is to make mpv library-safe.
+ // Think hard before adding new members.
+ struct mpv_global {
++    const struct velune_output *velune;
+     struct mp_log *log;
+     struct m_config_shadow *config;
+     struct mp_client_api *client_api;
+--- a/meson.build
++++ b/meson.build
+@@ -1355,6 +1355,7 @@
+     dependencies += vulkan
+     sources += files('video/out/hwdec/hwdec_vulkan.c',
+                      'video/out/vulkan/context.c',
++                     'video/out/vulkan/context_velune.c',
+                      'video/out/vulkan/utils.c',
+                      'video/filter/vf_gpu_vulkan.c')
+ endif
+@@ -1838,7 +1839,7 @@
+ minor = client_h_define.split('|')[1].strip('() ')
+ client_api_version = major + '.' + minor + '.0'
+ 
+-libmpv = library('mpv', sources, dependencies: dependencies, gnu_symbol_visibility: 'hidden',
++libmpv = library('velune-mpv', sources, dependencies: dependencies, gnu_symbol_visibility: 'hidden',
+                  include_directories: incdir_public,
+                  link_args: cc.get_supported_link_arguments(['-Wl,-Bsymbolic']),
+                  version: client_api_version, install: get_option('libmpv'),
+--- a/player/client.c
++++ b/player/client.c
+@@ -674,6 +674,13 @@
+     return res;
+ }
+ 
++#include "video/out/vulkan/velune_output.h"
++
++void velune_set_output(mpv_handle *ctx, const struct velune_output *out)
++{
++    ctx->mpctx->global->velune = out;
++}
++
+ int mpv_initialize(mpv_handle *ctx)
+ {
+     return mpv_initialize_opts(ctx, NULL);
+--- a/video/out/gpu/context.c
++++ b/video/out/gpu/context.c
+@@ -44,6 +44,7 @@
+ extern const struct ra_ctx_fns ra_ctx_android;
+ 
+ /* Vulkan */
++extern const struct ra_ctx_fns ra_ctx_velune;
+ extern const struct ra_ctx_fns ra_ctx_vulkan_wayland;
+ extern const struct ra_ctx_fns ra_ctx_vulkan_win;
+ extern const struct ra_ctx_fns ra_ctx_vulkan_xlib;
+@@ -84,6 +85,7 @@
+ 
+ // Vulkan contexts:
+ #if HAVE_VULKAN
++    &ra_ctx_velune,
+ #if HAVE_WIN32_DESKTOP
+     &ra_ctx_vulkan_win,
+ #endif
+--- a/video/out/vulkan/context.c
++++ b/video/out/vulkan/context.c
+@@ -523,6 +523,9 @@
+     if (!ctx->ra)
+         goto error;
+ 
++    if (!vk->surface && !strcmp(ctx->fns->name, "velune"))
++        return true;
++
+     // Create the swapchain
+     struct pl_vulkan_swapchain_params pl_params = {
+         .surface = vk->surface,
+@@ -614,7 +617,8 @@
+ static void swap_buffers(struct ra_swapchain *sw)
+ {
+     struct priv *p = sw->priv;
+-    pl_swapchain_swap_buffers(p->vk->swapchain);
++    if (p->vk->swapchain)
++        pl_swapchain_swap_buffers(p->vk->swapchain);
+     if (p->params.swap_buffers)
+         p->params.swap_buffers(sw->ctx);
+ }
+--- a/video/out/vo_gpu_next.c
++++ b/video/out/vo_gpu_next.c
+@@ -29,6 +29,8 @@
+ #include <libplacebo/utils/frame_queue.h>
+ 
+ #include "config.h"
++#include "common/global.h"
++#include "video/out/vulkan/velune_output.h"
+ #include "common/common.h"
+ #include "common/stats.h"
+ #include "misc/io_utils.h"
+@@ -1328,7 +1330,8 @@
+             return true;
+         }
+     }
+-    pl_swapchain_colorspace_hint(p->sw, hint);
++    if (p->sw)
++        pl_swapchain_colorspace_hint(p->sw, hint);
+     return false;
+ }
+ 
+@@ -1592,7 +1595,10 @@
+ 
+     struct pl_swapchain_frame swframe;
+     bool should_draw = sw->fns->start_frame(sw, NULL); // for wayland logic
+-    if (!should_draw || !pl_swapchain_start_frame(p->sw, &swframe)) {
++    const struct velune_output *out = p->global->velune;
++    if (!should_draw || !(p->sw ? pl_swapchain_start_frame(p->sw, &swframe) :
++            out && out->begin(out->opaque, pl_vulkan_get(p->gpu),
++                              vo->dwidth, vo->dheight, &swframe))) {
+         if (frame->current) {
+             // Advance the queue state to the current PTS to discard unused frames
+             struct pl_queue_params qparams = *pl_queue_params(
+@@ -1817,7 +1823,9 @@
+     struct ra_swapchain *sw = p->ra_ctx->swapchain;
+ 
+     if (p->frame_pending) {
+-        if (!pl_swapchain_submit_frame(p->sw))
++        const struct velune_output *out = p->global->velune;
++        if (!(p->sw ? pl_swapchain_submit_frame(p->sw) :
++                out && out->present(out->opaque)))
+             MP_ERR(vo, "Failed presenting frame!\n");
+         p->frame_pending = false;
+     }

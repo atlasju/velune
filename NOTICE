@@ -1,0 +1,11 @@
+Velune 0.8.2
+
+Velune is a Linux media player written in C++20 and Qt Quick. The source
+distribution includes the GNU General Public License, version 3. See LICENSE.
+
+The full Linux build includes a modified private build of mpv 0.42.0.
+Original source: https://github.com/mpv-player/mpv/releases/tag/v0.42.0
+Copyright the mpv, mplayer2 and MPlayer contributors, GPL-2.0-or-later.
+The original source archive and the Velune offscreen Vulkan output patch
+are included under third_party/mpv in the corresponding source package.
+FFmpeg, libplacebo and Qt are supplied by the distribution.

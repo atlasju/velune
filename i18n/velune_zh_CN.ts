@@ -1,0 +1,1075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="zh_CN">
+<context>
+    <name>Cli</name>
+    <message>
+        <source>Velune media player</source>
+        <translation>Velune 媒体播放器</translation>
+    </message>
+    <message>
+        <source>Use Vulkan for the separate native playback window.</source>
+        <translation>在独立的原生播放窗口使用 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Use Vulkan for embedded video (default).</source>
+        <translation>默认使用 Vulkan 内嵌播放视频。</translation>
+    </message>
+    <message>
+        <source>Keep the main window in SDR.</source>
+        <translation>主窗口始终使用 SDR。</translation>
+    </message>
+    <message>
+        <source>Use software rendering without Vulkan.</source>
+        <translation>使用软件渲染，禁用 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Open local media files or network URLs.</source>
+        <translation>打开本地媒体文件或网络链接。</translation>
+    </message>
+    <message>
+        <source>Expected a valid media file or URL.</source>
+        <translation>请指定有效的媒体文件或链接。</translation>
+    </message>
+</context>
+<context>
+    <name>ExtraControls</name>
+    <message>
+        <source>Choose a different time for the second loop point.</source>
+        <translation>选择另一个时间作为循环终点。</translation>
+    </message>
+    <message>
+        <source>Could not set a loop point (%1).</source>
+        <translation>无法设置循环点（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not clear the loop points (%1).</source>
+        <translation>无法清除循环点（%1）。</translation>
+    </message>
+    <message>
+        <source>A video frame is required to take a screenshot.</source>
+        <translation>截图需要视频画面。</translation>
+    </message>
+    <message>
+        <source>Could not open the Pictures folder.</source>
+        <translation>无法打开图片目录。</translation>
+    </message>
+    <message>
+        <source>Could not capture a screenshot (%1).</source>
+        <translation>无法截图（%1）。</translation>
+    </message>
+    <message>
+        <source>A video track is required to step frames.</source>
+        <translation>逐帧播放需要视频轨道。</translation>
+    </message>
+    <message>
+        <source>Could not seek to the first loop point (%1).</source>
+        <translation>无法跳转到循环起点（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not step frames (%1).</source>
+        <translation>无法逐帧播放（%1）。</translation>
+    </message>
+    <message>
+        <source>Screenshot saved to %1.</source>
+        <translation>截图已保存到 %1。</translation>
+    </message>
+</context>
+<context>
+    <name>HdrOutput</name>
+    <message>
+        <source>Cannot open the native video output.</source>
+        <translation>无法打开原生视频窗口。</translation>
+    </message>
+</context>
+<context>
+    <name>LanguagePicker</name>
+    <message>
+        <source>跟随系统</source>
+        <translation>跟随系统</translation>
+    </message>
+    <message>
+        <source>语言</source>
+        <translation>语言</translation>
+    </message>
+</context>
+<context>
+    <name>Main</name>
+    <message>
+        <source>%1 — Velune</source>
+        <translation>%1 — Velune</translation>
+    </message>
+    <message>
+        <source>关闭</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>已取消 A–B 循环</source>
+        <translation>已取消 A–B 循环</translation>
+    </message>
+    <message>
+        <source>保存播放列表…</source>
+        <translation>保存播放列表…</translation>
+    </message>
+    <message>
+        <source>播放列表已保存</source>
+        <translation>播放列表已保存</translation>
+    </message>
+    <message>
+        <source>无法保存播放列表</source>
+        <translation>无法保存播放列表</translation>
+    </message>
+    <message>
+        <source>打开文件</source>
+        <translation>打开文件</translation>
+    </message>
+    <message>
+        <source>打开</source>
+        <translation>打开</translation>
+    </message>
+    <message>
+        <source>载入外部音轨</source>
+        <translation>载入外部音轨</translation>
+    </message>
+    <message>
+        <source>载入外部字幕</source>
+        <translation>载入外部字幕</translation>
+    </message>
+    <message>
+        <source>载入</source>
+        <translation>载入</translation>
+    </message>
+    <message>
+        <source>打开链接</source>
+        <translation>打开链接</translation>
+    </message>
+    <message>
+        <source>输入媒体链接</source>
+        <translation>输入媒体链接</translation>
+    </message>
+    <message>
+        <source>媒体链接</source>
+        <translation>媒体链接</translation>
+    </message>
+    <message>
+        <source>无法播放媒体</source>
+        <translation>无法播放媒体</translation>
+    </message>
+    <message>
+        <source>确定</source>
+        <translation>确定</translation>
+    </message>
+    <message>
+        <source>Linux</source>
+        <translation>Linux</translation>
+    </message>
+    <message>
+        <source>Windows</source>
+        <translation>Windows</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>打开文件…</source>
+        <translation>打开文件…</translation>
+    </message>
+    <message>
+        <source>打开链接…</source>
+        <translation>打开链接…</translation>
+    </message>
+    <message>
+        <source>静音</source>
+        <translation>静音</translation>
+    </message>
+    <message>
+        <source>取消静音</source>
+        <translation>取消静音</translation>
+    </message>
+    <message>
+        <source>音量</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>上一项</source>
+        <translation>上一项</translation>
+    </message>
+    <message>
+        <source>减慢播放速度</source>
+        <translation>减慢播放速度</translation>
+    </message>
+    <message>
+        <source>播放</source>
+        <translation>播放</translation>
+    </message>
+    <message>
+        <source>暂停</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>加快播放速度</source>
+        <translation>加快播放速度</translation>
+    </message>
+    <message>
+        <source>下一项</source>
+        <translation>下一项</translation>
+    </message>
+    <message>
+        <source>更多播放操作</source>
+        <translation>更多播放操作</translation>
+    </message>
+    <message>
+        <source>退出画中画</source>
+        <translation>退出画中画</translation>
+    </message>
+    <message>
+        <source>画中画</source>
+        <translation>画中画</translation>
+    </message>
+    <message>
+        <source>退出全屏</source>
+        <translation>退出全屏</translation>
+    </message>
+    <message>
+        <source>进入全屏</source>
+        <translation>进入全屏</translation>
+    </message>
+    <message>
+        <source>跳转到时间…</source>
+        <translation>跳转到时间…</translation>
+    </message>
+    <message>
+        <source>设置循环起点 A</source>
+        <translation>设置循环起点 A</translation>
+    </message>
+    <message>
+        <source>设置循环终点 B</source>
+        <translation>设置循环终点 B</translation>
+    </message>
+    <message>
+        <source>取消 A–B 循环</source>
+        <translation>取消 A–B 循环</translation>
+    </message>
+    <message>
+        <source>上一帧</source>
+        <translation>上一帧</translation>
+    </message>
+    <message>
+        <source>下一帧</source>
+        <translation>下一帧</translation>
+    </message>
+    <message>
+        <source>截图</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>媒体信息</source>
+        <translation>媒体信息</translation>
+    </message>
+    <message>
+        <source>字幕</source>
+        <translation>字幕</translation>
+    </message>
+    <message>
+        <source>在线字幕</source>
+        <translation>在线字幕</translation>
+    </message>
+    <message>
+        <source>原生视频输出</source>
+        <translation>原生视频输出</translation>
+    </message>
+    <message>
+        <source>输出传递函数 · %1</source>
+        <translation>输出传递函数 · %1</translation>
+    </message>
+    <message>
+        <source>返回内嵌播放</source>
+        <translation>返回内嵌播放</translation>
+    </message>
+    <message>
+        <source>视频</source>
+        <translation>视频</translation>
+    </message>
+    <message>
+        <source>音频</source>
+        <translation>音频</translation>
+    </message>
+    <message>
+        <source>视频码率</source>
+        <translation>视频码率</translation>
+    </message>
+    <message>
+        <source>音频码率</source>
+        <translation>音频码率</translation>
+    </message>
+    <message>
+        <source>解码</source>
+        <translation>解码</translation>
+    </message>
+    <message>
+        <source>软件解码</source>
+        <translation>软件解码</translation>
+    </message>
+    <message>
+        <source>动态范围</source>
+        <translation>动态范围</translation>
+    </message>
+    <message>
+        <source>播放列表</source>
+        <translation>播放列表</translation>
+    </message>
+    <message>
+        <source>播放设置</source>
+        <translation>播放设置</translation>
+    </message>
+    <message>
+        <source>播放进度</source>
+        <translation>播放进度</translation>
+    </message>
+    <message>
+        <source>拖动框选裁剪区域</source>
+        <translation>拖动框选裁剪区域</translation>
+    </message>
+    <message>
+        <source>取消</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>应用裁剪</source>
+        <translation>应用裁剪</translation>
+    </message>
+</context>
+<context>
+    <name>OnlineSubtitles</name>
+    <message>
+        <source>Shooter</source>
+        <translation>射手</translation>
+    </message>
+    <message>
+        <source>Xunlei</source>
+        <translation>迅雷</translation>
+    </message>
+    <message>
+        <source>Title only</source>
+        <translation>仅片名</translation>
+    </message>
+    <message>
+        <source>File fingerprint</source>
+        <translation>文件指纹</translation>
+    </message>
+    <message>
+        <source>Subtitle %1</source>
+        <translation>字幕 %1</translation>
+    </message>
+    <message>
+        <source>Cancelled.</source>
+        <translation>已取消。</translation>
+    </message>
+    <message>
+        <source>Enter a title without a path or URL.</source>
+        <translation>请输入片名，勿包含路径或网址。</translation>
+    </message>
+    <message>
+        <source>Searching for subtitles…</source>
+        <translation>正在搜索字幕…</translation>
+    </message>
+    <message>
+        <source>Subtitle services unavailable. Retry later.</source>
+        <translation>无法连接字幕服务，请稍后重试。</translation>
+    </message>
+    <message>
+        <source>No compatible results. Try another title or year.</source>
+        <translation>没有合适的字幕，试试其他片名或年份。</translation>
+    </message>
+    <message>
+        <source>Choose a subtitle. Title matches may need a timing adjustment.</source>
+        <translation>请选择字幕。仅片名匹配的字幕可能需要调整同步。</translation>
+    </message>
+    <message>
+        <source>No reliable automatic match. Choose a result or search by title.</source>
+        <translation>未找到可靠的自动匹配，请手动选择或按片名搜索。</translation>
+    </message>
+    <message>
+        <source>Checking subtitle language and timing…</source>
+        <translation>正在校验字幕语言和时间轴…</translation>
+    </message>
+    <message>
+        <source>Cannot write the subtitle cache.</source>
+        <translation>无法写入字幕缓存。</translation>
+    </message>
+    <message>
+        <source>Could not load this subtitle. Try another result.</source>
+        <translation>无法加载该字幕，请试试其他结果。</translation>
+    </message>
+    <message>
+        <source>Loaded from the subtitle cache.</source>
+        <translation>已从本地缓存加载字幕。</translation>
+    </message>
+    <message>
+        <source>Online subtitle loaded.</source>
+        <translation>已加载在线字幕。</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackSettings</name>
+    <message>
+        <source>默认</source>
+        <translation>默认</translation>
+    </message>
+    <message>
+        <source>无</source>
+        <translation>无</translation>
+    </message>
+    <message>
+        <source>关闭</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>自动</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>外挂</source>
+        <translation>外挂</translation>
+    </message>
+    <message>
+        <source>播放设置</source>
+        <translation>播放设置</translation>
+    </message>
+    <message>
+        <source>关闭播放设置</source>
+        <translation>关闭播放设置</translation>
+    </message>
+    <message>
+        <source>布局</source>
+        <translation>布局</translation>
+    </message>
+    <message>
+        <source>视频</source>
+        <translation>视频</translation>
+    </message>
+    <message>
+        <source>音频</source>
+        <translation>音频</translation>
+    </message>
+    <message>
+        <source>字幕</source>
+        <translation>字幕</translation>
+    </message>
+    <message>
+        <source>画面适配</source>
+        <translation>画面适配</translation>
+    </message>
+    <message>
+        <source>窗口适应屏幕</source>
+        <translation>窗口适应屏幕</translation>
+    </message>
+    <message>
+        <source>屏幕控制器</source>
+        <translation>屏幕控制器</translation>
+    </message>
+    <message>
+        <source>浮动</source>
+        <translation>浮动</translation>
+    </message>
+    <message>
+        <source>底部</source>
+        <translation>底部</translation>
+    </message>
+    <message>
+        <source>自动隐藏</source>
+        <translation>自动隐藏</translation>
+    </message>
+    <message>
+        <source>隐藏延时</source>
+        <translation>隐藏延时</translation>
+    </message>
+    <message>
+        <source>隐藏动画</source>
+        <translation>隐藏动画</translation>
+    </message>
+    <message>
+        <source>淡出</source>
+        <translation>淡出</translation>
+    </message>
+    <message>
+        <source>滑动</source>
+        <translation>滑动</translation>
+    </message>
+    <message>
+        <source>无动画</source>
+        <translation>无动画</translation>
+    </message>
+    <message>
+        <source>语言</source>
+        <translation>语言</translation>
+    </message>
+    <message>
+        <source>视频轨道</source>
+        <translation>视频轨道</translation>
+    </message>
+    <message>
+        <source>解码与显示</source>
+        <translation>解码与显示</translation>
+    </message>
+    <message>
+        <source>优先硬件解码</source>
+        <translation>优先硬件解码</translation>
+    </message>
+    <message>
+        <source>软件解码</source>
+        <translation>软件解码</translation>
+    </message>
+    <message>
+        <source>硬件解码 · %1</source>
+        <translation>硬件解码 · %1</translation>
+    </message>
+    <message>
+        <source>无视频轨道</source>
+        <translation>无视频轨道</translation>
+    </message>
+    <message>
+        <source>HDR 转 SDR 色调映射</source>
+        <translation>HDR 转 SDR 色调映射</translation>
+    </message>
+    <message>
+        <source>返回内嵌播放</source>
+        <translation>返回内嵌播放</translation>
+    </message>
+    <message>
+        <source>打开原生播放窗口</source>
+        <translation>打开原生播放窗口</translation>
+    </message>
+    <message>
+        <source>当前窗口以 SDR 显示。此会话未启用原生视频输出。</source>
+        <translation>当前窗口以 SDR 显示。此会话未启用原生视频输出。</translation>
+    </message>
+    <message>
+        <source>输出传递函数 · %1</source>
+        <translation>输出传递函数 · %1</translation>
+    </message>
+    <message>
+        <source>原生窗口根据显示器能力选择输出。按 Q 返回。</source>
+        <translation>原生窗口根据显示器能力选择输出。按 Q 返回。</translation>
+    </message>
+    <message>
+        <source>宽高比</source>
+        <translation>宽高比</translation>
+    </message>
+    <message>
+        <source>自定义宽高比</source>
+        <translation>自定义宽高比</translation>
+    </message>
+    <message>
+        <source>自定义，例如 1.85:1</source>
+        <translation>自定义，例如 1.85:1</translation>
+    </message>
+    <message>
+        <source>裁剪</source>
+        <translation>裁剪</translation>
+    </message>
+    <message>
+        <source>自定义裁剪</source>
+        <translation>自定义裁剪</translation>
+    </message>
+    <message>
+        <source>宽高比或 1280x720+0+0</source>
+        <translation>宽高比或 1280x720+0+0</translation>
+    </message>
+    <message>
+        <source>框选裁剪区域…</source>
+        <translation>框选裁剪区域…</translation>
+    </message>
+    <message>
+        <source>旋转</source>
+        <translation>旋转</translation>
+    </message>
+    <message>
+        <source>播放速度</source>
+        <translation>播放速度</translation>
+    </message>
+    <message>
+        <source>速度</source>
+        <translation>速度</translation>
+    </message>
+    <message>
+        <source>视频均衡器</source>
+        <translation>视频均衡器</translation>
+    </message>
+    <message>
+        <source>亮度</source>
+        <translation>亮度</translation>
+    </message>
+    <message>
+        <source>对比度</source>
+        <translation>对比度</translation>
+    </message>
+    <message>
+        <source>饱和度</source>
+        <translation>饱和度</translation>
+    </message>
+    <message>
+        <source>伽马</source>
+        <translation>伽马</translation>
+    </message>
+    <message>
+        <source>色调</source>
+        <translation>色调</translation>
+    </message>
+    <message>
+        <source>音轨</source>
+        <translation>音轨</translation>
+    </message>
+    <message>
+        <source>载入外部音轨…</source>
+        <translation>载入外部音轨…</translation>
+    </message>
+    <message>
+        <source>音量与同步</source>
+        <translation>音量与同步</translation>
+    </message>
+    <message>
+        <source>音量</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>音频延迟</source>
+        <translation>音频延迟</translation>
+    </message>
+    <message>
+        <source>音频均衡器</source>
+        <translation>音频均衡器</translation>
+    </message>
+    <message>
+        <source>%1 Hz 增益</source>
+        <translation>%1 Hz 增益</translation>
+    </message>
+    <message>
+        <source>重置均衡器</source>
+        <translation>重置均衡器</translation>
+    </message>
+    <message>
+        <source>主字幕</source>
+        <translation>主字幕</translation>
+    </message>
+    <message>
+        <source>优先使用同目录的匹配外挂字幕。没有外挂时，按首选语言选择内封字幕。</source>
+        <translation>优先使用同目录的匹配外挂字幕。没有外挂时，按首选语言选择内封字幕。</translation>
+    </message>
+    <message>
+        <source>主字幕轨道</source>
+        <translation>主字幕轨道</translation>
+    </message>
+    <message>
+        <source>显示主字幕</source>
+        <translation>显示主字幕</translation>
+    </message>
+    <message>
+        <source>在线字幕</source>
+        <translation>在线字幕</translation>
+    </message>
+    <message>
+        <source>自动匹配在线字幕</source>
+        <translation>自动匹配在线字幕</translation>
+    </message>
+    <message>
+        <source>无合适的本地字幕时，自动匹配仅向射手和迅雷发送视频指纹。</source>
+        <translation>无合适的本地字幕时，自动匹配仅向射手和迅雷发送视频指纹。</translation>
+    </message>
+    <message>
+        <source>手动搜索会向射手和迅雷发送视频指纹，并向迅雷发送下方片名。</source>
+        <translation>手动搜索会向射手和迅雷发送视频指纹，并向迅雷发送下方片名。</translation>
+    </message>
+    <message>
+        <source>在线字幕搜索片名</source>
+        <translation>在线字幕搜索片名</translation>
+    </message>
+    <message>
+        <source>片名、年份或季集</source>
+        <translation>片名、年份或季集</translation>
+    </message>
+    <message>
+        <source>取消</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>搜索</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>在线字幕适用于本地视频和已挂载 SMB 共享中的视频。</source>
+        <translation>在线字幕适用于本地视频和已挂载 SMB 共享中的视频。</translation>
+    </message>
+    <message>
+        <source>第二字幕</source>
+        <translation>第二字幕</translation>
+    </message>
+    <message>
+        <source>第二字幕轨道</source>
+        <translation>第二字幕轨道</translation>
+    </message>
+    <message>
+        <source>显示第二字幕</source>
+        <translation>显示第二字幕</translation>
+    </message>
+    <message>
+        <source>载入外部字幕…</source>
+        <translation>载入外部字幕…</translation>
+    </message>
+    <message>
+        <source>位置、大小与同步</source>
+        <translation>位置、大小与同步</translation>
+    </message>
+    <message>
+        <source>位置</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>缩放</source>
+        <translation>缩放</translation>
+    </message>
+    <message>
+        <source>字幕延迟</source>
+        <translation>字幕延迟</translation>
+    </message>
+    <message>
+        <source>文字样式</source>
+        <translation>文字样式</translation>
+    </message>
+    <message>
+        <source>字幕字体</source>
+        <translation>字幕字体</translation>
+    </message>
+    <message>
+        <source>星光照亮了回家的路。</source>
+        <translation>星光照亮了回家的路。</translation>
+    </message>
+    <message>
+        <source>ASS / SSA 样式</source>
+        <translation>ASS / SSA 样式</translation>
+    </message>
+    <message>
+        <source>保留原样</source>
+        <translation>保留原样</translation>
+    </message>
+    <message>
+        <source>仅替换字体</source>
+        <translation>仅替换字体</translation>
+    </message>
+    <message>
+        <source>使用播放器样式</source>
+        <translation>使用播放器样式</translation>
+    </message>
+    <message>
+        <source>强制使用播放器样式（纯文本）</source>
+        <translation>强制使用播放器样式（纯文本）</translation>
+    </message>
+    <message>
+        <source>行内标签可能指定其他字体。纯文本模式会移除原有的定位和特效。</source>
+        <translation>行内标签可能指定其他字体。纯文本模式会移除原有的定位和特效。</translation>
+    </message>
+    <message>
+        <source>字号</source>
+        <translation>字号</translation>
+    </message>
+    <message>
+        <source>粗体</source>
+        <translation>粗体</translation>
+    </message>
+    <message>
+        <source>斜体</source>
+        <translation>斜体</translation>
+    </message>
+    <message>
+        <source>字间距</source>
+        <translation>字间距</translation>
+    </message>
+    <message>
+        <source>边缘模糊</source>
+        <translation>边缘模糊</translation>
+    </message>
+    <message>
+        <source>文字颜色</source>
+        <translation>文字颜色</translation>
+    </message>
+    <message>
+        <source>描边颜色</source>
+        <translation>描边颜色</translation>
+    </message>
+    <message>
+        <source>描边宽度</source>
+        <translation>描边宽度</translation>
+    </message>
+    <message>
+        <source>阴影颜色</source>
+        <translation>阴影颜色</translation>
+    </message>
+    <message>
+        <source>阴影偏移</source>
+        <translation>阴影偏移</translation>
+    </message>
+    <message>
+        <source>适应屏幕</source>
+        <translation>适应屏幕</translation>
+    </message>
+    <message>
+        <source>填满</source>
+        <translation>填满</translation>
+    </message>
+    <message>
+        <source>拉伸</source>
+        <translation>拉伸</translation>
+    </message>
+    <message>
+        <source>首选字幕语言</source>
+        <translation>首选字幕语言</translation>
+    </message>
+    <message>
+        <source>首选音轨语言</source>
+        <translation>首选音轨语言</translation>
+    </message>
+    <message>
+        <source>英语</source>
+        <translation>英语</translation>
+    </message>
+    <message>
+        <source>简体中文</source>
+        <translation>简体中文</translation>
+    </message>
+    <message>
+        <source>普通话</source>
+        <translation>普通话</translation>
+    </message>
+    <message>
+        <source>繁体中文</source>
+        <translation>繁体中文</translation>
+    </message>
+    <message>
+        <source>粤语</source>
+        <translation>粤语</translation>
+    </message>
+    <message>
+        <source>日语</source>
+        <translation>日语</translation>
+    </message>
+    <message>
+        <source>韩语</source>
+        <translation>韩语</translation>
+    </message>
+    <message>
+        <source>法语</source>
+        <translation>法语</translation>
+    </message>
+    <message>
+        <source>西班牙语</source>
+        <translation>西班牙语</translation>
+    </message>
+    <message>
+        <source>德语</source>
+        <translation>德语</translation>
+    </message>
+    <message>
+        <source>应用</source>
+        <translation>应用</translation>
+    </message>
+    <message>
+        <source>重置%1</source>
+        <translation>重置%1</translation>
+    </message>
+</context>
+<context>
+    <name>PlaylistPanel</name>
+    <message>
+        <source>播放列表</source>
+        <translation>播放列表</translation>
+    </message>
+    <message>
+        <source>章节</source>
+        <translation>章节</translation>
+    </message>
+    <message>
+        <source>关闭播放列表</source>
+        <translation>关闭播放列表</translation>
+    </message>
+    <message>
+        <source>播放列表为空</source>
+        <translation>播放列表为空</translation>
+    </message>
+    <message>
+        <source>章节 %1</source>
+        <translation>章节 %1</translation>
+    </message>
+    <message>
+        <source>此媒体没有章节</source>
+        <translation>此媒体没有章节</translation>
+    </message>
+    <message>
+        <source>单曲循环</source>
+        <translation>单曲循环</translation>
+    </message>
+    <message>
+        <source>列表循环</source>
+        <translation>列表循环</translation>
+    </message>
+    <message>
+        <source>关闭循环</source>
+        <translation>关闭循环</translation>
+    </message>
+    <message>
+        <source>关闭随机播放</source>
+        <translation>关闭随机播放</translation>
+    </message>
+    <message>
+        <source>开启随机播放</source>
+        <translation>开启随机播放</translation>
+    </message>
+    <message>
+        <source>排序播放列表</source>
+        <translation>排序播放列表</translation>
+    </message>
+    <message>
+        <source>%1 项</source>
+        <translation>%1 项</translation>
+    </message>
+    <message>
+        <source>添加到播放列表</source>
+        <translation>添加到播放列表</translation>
+    </message>
+    <message>
+        <source>移除所选项目</source>
+        <translation>移除所选项目</translation>
+    </message>
+    <message>
+        <source>清空播放列表</source>
+        <translation>清空播放列表</translation>
+    </message>
+    <message>
+        <source>添加文件…</source>
+        <translation>添加文件…</translation>
+    </message>
+    <message>
+        <source>添加网址…</source>
+        <translation>添加网址…</translation>
+    </message>
+    <message>
+        <source>保存播放列表…</source>
+        <translation>保存播放列表…</translation>
+    </message>
+    <message>
+        <source>按名称升序</source>
+        <translation>按名称升序</translation>
+    </message>
+    <message>
+        <source>按名称降序</source>
+        <translation>按名称降序</translation>
+    </message>
+    <message>
+        <source>播放</source>
+        <translation>播放</translation>
+    </message>
+    <message>
+        <source>设为下一项播放</source>
+        <translation>设为下一项播放</translation>
+    </message>
+    <message>
+        <source>上移</source>
+        <translation>上移</translation>
+    </message>
+    <message>
+        <source>下移</source>
+        <translation>下移</translation>
+    </message>
+    <message>
+        <source>定位当前播放项目</source>
+        <translation>定位当前播放项目</translation>
+    </message>
+</context>
+<context>
+    <name>VideoItem</name>
+    <message>
+        <source>无法打开 SMB 共享。请先在系统文件管理器中连接该共享，然后重试。</source>
+        <translation>无法打开 SMB 共享。请先在系统文件管理器中连接该共享，然后重试。</translation>
+    </message>
+    <message>
+        <source>Could not create the playback engine.</source>
+        <translation>无法创建播放引擎。</translation>
+    </message>
+    <message>
+        <source>Could not initialize the playback engine (%1).</source>
+        <translation>无法初始化播放引擎（%1）。</translation>
+    </message>
+    <message>
+        <source>Choose a valid media file or URL.</source>
+        <translation>请选择有效的媒体文件或链接。</translation>
+    </message>
+    <message>
+        <source>Could not initialize the Vulkan video renderer (%1). Restart with --software.</source>
+        <translation>无法初始化 Vulkan 视频渲染器（%1）。请使用 --software 重新启动。</translation>
+    </message>
+    <message>
+        <source>Could not initialize the video renderer (%1).</source>
+        <translation>无法初始化视频渲染器（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not open the media (%1).</source>
+        <translation>无法打开媒体（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not update the playlist (%1).</source>
+        <translation>无法更新播放列表（%1）。</translation>
+    </message>
+    <message>
+        <source>Unknown playback setting (%1).</source>
+        <translation>无法识别播放设置（%1）。</translation>
+    </message>
+    <message>
+        <source>Invalid value for the playback setting %1.</source>
+        <translation>播放设置 %1 的值无效。</translation>
+    </message>
+    <message>
+        <source>Online subtitles</source>
+        <translation>在线字幕</translation>
+    </message>
+    <message>
+        <source>Unknown video fit mode (%1).</source>
+        <translation>无法识别画面适配模式（%1）。</translation>
+    </message>
+    <message>
+        <source>A video frame is required before cropping.</source>
+        <translation>请等待视频画面出现，再进行裁剪。</translation>
+    </message>
+    <message>
+        <source>The crop rectangle must fit inside the video frame.</source>
+        <translation>裁剪区域必须在视频画面范围内。</translation>
+    </message>
+    <message>
+        <source>The audio equalizer requires ten gain values.</source>
+        <translation>音频均衡器需要 10 个增益值。</translation>
+    </message>
+    <message>
+        <source>Audio equalizer gains must be between −24 and 24 dB.</source>
+        <translation>音频均衡器的增益值必须介于 −24 和 24 dB 之间。</translation>
+    </message>
+    <message>
+        <source>Choose a valid audio or subtitle file.</source>
+        <translation>请选择有效的音频或字幕文件。</translation>
+    </message>
+    <message>
+        <source>Could not add the external track (%1).</source>
+        <translation>无法添加外部轨道（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not apply the playback setting (%1).</source>
+        <translation>无法应用播放设置（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not play the media (%1).</source>
+        <translation>无法播放媒体（%1）。</translation>
+    </message>
+    <message>
+        <source>The playback engine stopped.</source>
+        <translation>播放引擎已停止。</translation>
+    </message>
+</context>
+</TS>

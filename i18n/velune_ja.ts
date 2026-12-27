@@ -1,0 +1,1075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="ja">
+<context>
+    <name>Cli</name>
+    <message>
+        <source>Velune media player</source>
+        <translation>Velune メディアプレーヤー</translation>
+    </message>
+    <message>
+        <source>Use Vulkan for the separate native playback window.</source>
+        <translation>独立したネイティブ再生ウィンドウで Vulkan を使用します。</translation>
+    </message>
+    <message>
+        <source>Use Vulkan for embedded video (default).</source>
+        <translation>埋め込み動画に Vulkan を使用します（既定）。</translation>
+    </message>
+    <message>
+        <source>Keep the main window in SDR.</source>
+        <translation>メインウィンドウを SDR に固定します。</translation>
+    </message>
+    <message>
+        <source>Use software rendering without Vulkan.</source>
+        <translation>Vulkan を使わずソフトウェアで描画します。</translation>
+    </message>
+    <message>
+        <source>Open local media files or network URLs.</source>
+        <translation>ローカルのメディアファイルまたはネットワーク URL を開きます。</translation>
+    </message>
+    <message>
+        <source>Expected a valid media file or URL.</source>
+        <translation>有効なメディアファイルまたはURLを指定してください。</translation>
+    </message>
+</context>
+<context>
+    <name>ExtraControls</name>
+    <message>
+        <source>Choose a different time for the second loop point.</source>
+        <translation>別のループ終了位置を選択してください。</translation>
+    </message>
+    <message>
+        <source>Could not set a loop point (%1).</source>
+        <translation>ループ位置を設定できません（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not clear the loop points (%1).</source>
+        <translation>ループ位置を解除できません（%1）。</translation>
+    </message>
+    <message>
+        <source>A video frame is required to take a screenshot.</source>
+        <translation>スクリーンショットには映像が必要です。</translation>
+    </message>
+    <message>
+        <source>Could not open the Pictures folder.</source>
+        <translation>ピクチャフォルダを開けません。</translation>
+    </message>
+    <message>
+        <source>Could not capture a screenshot (%1).</source>
+        <translation>スクリーンショットを保存できません（%1）。</translation>
+    </message>
+    <message>
+        <source>A video track is required to step frames.</source>
+        <translation>コマ送りには映像トラックが必要です。</translation>
+    </message>
+    <message>
+        <source>Could not seek to the first loop point (%1).</source>
+        <translation>ループ開始位置に移動できません（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not step frames (%1).</source>
+        <translation>コマ送りできません（%1）。</translation>
+    </message>
+    <message>
+        <source>Screenshot saved to %1.</source>
+        <translation>スクリーンショットを %1 に保存しました。</translation>
+    </message>
+</context>
+<context>
+    <name>HdrOutput</name>
+    <message>
+        <source>Cannot open the native video output.</source>
+        <translation>ネイティブ映像出力を開けません。</translation>
+    </message>
+</context>
+<context>
+    <name>LanguagePicker</name>
+    <message>
+        <source>跟随系统</source>
+        <translation>システムに従う</translation>
+    </message>
+    <message>
+        <source>语言</source>
+        <translation>言語</translation>
+    </message>
+</context>
+<context>
+    <name>Main</name>
+    <message>
+        <source>%1 — Velune</source>
+        <translation>%1 — Velune</translation>
+    </message>
+    <message>
+        <source>关闭</source>
+        <translation>オフ</translation>
+    </message>
+    <message>
+        <source>已取消 A–B 循环</source>
+        <translation>A–B リピートを解除しました</translation>
+    </message>
+    <message>
+        <source>保存播放列表…</source>
+        <translation>プレイリストを保存…</translation>
+    </message>
+    <message>
+        <source>播放列表已保存</source>
+        <translation>プレイリストを保存しました</translation>
+    </message>
+    <message>
+        <source>无法保存播放列表</source>
+        <translation>プレイリストを保存できません</translation>
+    </message>
+    <message>
+        <source>打开文件</source>
+        <translation>ファイルを開く</translation>
+    </message>
+    <message>
+        <source>打开</source>
+        <translation>開く</translation>
+    </message>
+    <message>
+        <source>载入外部音轨</source>
+        <translation>外部音声を読み込む</translation>
+    </message>
+    <message>
+        <source>载入外部字幕</source>
+        <translation>外部字幕を読み込む</translation>
+    </message>
+    <message>
+        <source>载入</source>
+        <translation>読み込む</translation>
+    </message>
+    <message>
+        <source>打开链接</source>
+        <translation>リンクを開く</translation>
+    </message>
+    <message>
+        <source>输入媒体链接</source>
+        <translation>メディアのURLを入力</translation>
+    </message>
+    <message>
+        <source>媒体链接</source>
+        <translation>メディアのURL</translation>
+    </message>
+    <message>
+        <source>无法播放媒体</source>
+        <translation>メディアを再生できません</translation>
+    </message>
+    <message>
+        <source>确定</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Linux</source>
+        <translation>Linux</translation>
+    </message>
+    <message>
+        <source>Windows</source>
+        <translation>Windows</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>打开文件…</source>
+        <translation>ファイルを開く…</translation>
+    </message>
+    <message>
+        <source>打开链接…</source>
+        <translation>リンクを開く…</translation>
+    </message>
+    <message>
+        <source>静音</source>
+        <translation>ミュート</translation>
+    </message>
+    <message>
+        <source>取消静音</source>
+        <translation>ミュート解除</translation>
+    </message>
+    <message>
+        <source>音量</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>上一项</source>
+        <translation>前の項目</translation>
+    </message>
+    <message>
+        <source>减慢播放速度</source>
+        <translation>再生速度を下げる</translation>
+    </message>
+    <message>
+        <source>播放</source>
+        <translation>再生</translation>
+    </message>
+    <message>
+        <source>暂停</source>
+        <translation>一時停止</translation>
+    </message>
+    <message>
+        <source>加快播放速度</source>
+        <translation>再生速度を上げる</translation>
+    </message>
+    <message>
+        <source>下一项</source>
+        <translation>次の項目</translation>
+    </message>
+    <message>
+        <source>更多播放操作</source>
+        <translation>その他の再生操作</translation>
+    </message>
+    <message>
+        <source>退出画中画</source>
+        <translation>ピクチャ・イン・ピクチャを終了</translation>
+    </message>
+    <message>
+        <source>画中画</source>
+        <translation>ピクチャ・イン・ピクチャ</translation>
+    </message>
+    <message>
+        <source>退出全屏</source>
+        <translation>全画面表示を終了</translation>
+    </message>
+    <message>
+        <source>进入全屏</source>
+        <translation>全画面表示にする</translation>
+    </message>
+    <message>
+        <source>跳转到时间…</source>
+        <translation>指定時間へ移動…</translation>
+    </message>
+    <message>
+        <source>设置循环起点 A</source>
+        <translation>開始位置 A を設定</translation>
+    </message>
+    <message>
+        <source>设置循环终点 B</source>
+        <translation>終了位置 B を設定</translation>
+    </message>
+    <message>
+        <source>取消 A–B 循环</source>
+        <translation>A–B リピートを解除</translation>
+    </message>
+    <message>
+        <source>上一帧</source>
+        <translation>コマ戻し</translation>
+    </message>
+    <message>
+        <source>下一帧</source>
+        <translation>コマ送り</translation>
+    </message>
+    <message>
+        <source>截图</source>
+        <translation>スクリーンショット</translation>
+    </message>
+    <message>
+        <source>媒体信息</source>
+        <translation>メディア情報</translation>
+    </message>
+    <message>
+        <source>字幕</source>
+        <translation>字幕</translation>
+    </message>
+    <message>
+        <source>在线字幕</source>
+        <translation>オンライン字幕</translation>
+    </message>
+    <message>
+        <source>原生视频输出</source>
+        <translation>ネイティブ映像出力</translation>
+    </message>
+    <message>
+        <source>输出传递函数 · %1</source>
+        <translation>出力伝達関数 · %1</translation>
+    </message>
+    <message>
+        <source>返回内嵌播放</source>
+        <translation>埋め込み再生に戻る</translation>
+    </message>
+    <message>
+        <source>视频</source>
+        <translation>映像</translation>
+    </message>
+    <message>
+        <source>音频</source>
+        <translation>音声</translation>
+    </message>
+    <message>
+        <source>视频码率</source>
+        <translation>映像ビットレート</translation>
+    </message>
+    <message>
+        <source>音频码率</source>
+        <translation>音声ビットレート</translation>
+    </message>
+    <message>
+        <source>解码</source>
+        <translation>デコーダー</translation>
+    </message>
+    <message>
+        <source>软件解码</source>
+        <translation>ソフトウェアデコード</translation>
+    </message>
+    <message>
+        <source>动态范围</source>
+        <translation>ダイナミックレンジ</translation>
+    </message>
+    <message>
+        <source>播放列表</source>
+        <translation>プレイリスト</translation>
+    </message>
+    <message>
+        <source>播放设置</source>
+        <translation>再生設定</translation>
+    </message>
+    <message>
+        <source>播放进度</source>
+        <translation>再生位置</translation>
+    </message>
+    <message>
+        <source>拖动框选裁剪区域</source>
+        <translation>ドラッグして切り抜く範囲を選択</translation>
+    </message>
+    <message>
+        <source>取消</source>
+        <translation>キャンセル</translation>
+    </message>
+    <message>
+        <source>应用裁剪</source>
+        <translation>切り抜きを適用</translation>
+    </message>
+</context>
+<context>
+    <name>OnlineSubtitles</name>
+    <message>
+        <source>Shooter</source>
+        <translation>射手</translation>
+    </message>
+    <message>
+        <source>Xunlei</source>
+        <translation>迅雷</translation>
+    </message>
+    <message>
+        <source>Title only</source>
+        <translation>タイトルのみ</translation>
+    </message>
+    <message>
+        <source>File fingerprint</source>
+        <translation>ファイル指紋</translation>
+    </message>
+    <message>
+        <source>Subtitle %1</source>
+        <translation>字幕 %1</translation>
+    </message>
+    <message>
+        <source>Cancelled.</source>
+        <translation>キャンセルしました。</translation>
+    </message>
+    <message>
+        <source>Enter a title without a path or URL.</source>
+        <translation>パスや URL を含めずにタイトルを入力してください。</translation>
+    </message>
+    <message>
+        <source>Searching for subtitles…</source>
+        <translation>字幕を検索中…</translation>
+    </message>
+    <message>
+        <source>Subtitle services unavailable. Retry later.</source>
+        <translation>字幕サービスを利用できません。後でもう一度お試しください。</translation>
+    </message>
+    <message>
+        <source>No compatible results. Try another title or year.</source>
+        <translation>適切な字幕がありません。別のタイトルや年をお試しください。</translation>
+    </message>
+    <message>
+        <source>Choose a subtitle. Title matches may need a timing adjustment.</source>
+        <translation>字幕を選んでください。タイトルのみの一致ではタイミングの調整が必要な場合があります。</translation>
+    </message>
+    <message>
+        <source>No reliable automatic match. Choose a result or search by title.</source>
+        <translation>確実に一致する字幕がありません。手動で選ぶかタイトルで検索してください。</translation>
+    </message>
+    <message>
+        <source>Checking subtitle language and timing…</source>
+        <translation>字幕の言語とタイミングを確認中…</translation>
+    </message>
+    <message>
+        <source>Cannot write the subtitle cache.</source>
+        <translation>字幕キャッシュに書き込めません。</translation>
+    </message>
+    <message>
+        <source>Could not load this subtitle. Try another result.</source>
+        <translation>字幕を読み込めません。別の候補をお試しください。</translation>
+    </message>
+    <message>
+        <source>Loaded from the subtitle cache.</source>
+        <translation>キャッシュから字幕を読み込みました。</translation>
+    </message>
+    <message>
+        <source>Online subtitle loaded.</source>
+        <translation>オンライン字幕を読み込みました。</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackSettings</name>
+    <message>
+        <source>默认</source>
+        <translation>既定</translation>
+    </message>
+    <message>
+        <source>无</source>
+        <translation>なし</translation>
+    </message>
+    <message>
+        <source>关闭</source>
+        <translation>オフ</translation>
+    </message>
+    <message>
+        <source>自动</source>
+        <translation>自動</translation>
+    </message>
+    <message>
+        <source>外挂</source>
+        <translation>外部</translation>
+    </message>
+    <message>
+        <source>播放设置</source>
+        <translation>再生設定</translation>
+    </message>
+    <message>
+        <source>关闭播放设置</source>
+        <translation>再生設定を閉じる</translation>
+    </message>
+    <message>
+        <source>布局</source>
+        <translation>レイアウト</translation>
+    </message>
+    <message>
+        <source>视频</source>
+        <translation>映像</translation>
+    </message>
+    <message>
+        <source>音频</source>
+        <translation>音声</translation>
+    </message>
+    <message>
+        <source>字幕</source>
+        <translation>字幕</translation>
+    </message>
+    <message>
+        <source>画面适配</source>
+        <translation>画面の合わせ方</translation>
+    </message>
+    <message>
+        <source>窗口适应屏幕</source>
+        <translation>ウィンドウを画面に合わせる</translation>
+    </message>
+    <message>
+        <source>屏幕控制器</source>
+        <translation>画面上のコントロール</translation>
+    </message>
+    <message>
+        <source>浮动</source>
+        <translation>フローティング</translation>
+    </message>
+    <message>
+        <source>底部</source>
+        <translation>下部</translation>
+    </message>
+    <message>
+        <source>自动隐藏</source>
+        <translation>自動的に隠す</translation>
+    </message>
+    <message>
+        <source>隐藏延时</source>
+        <translation>非表示まで</translation>
+    </message>
+    <message>
+        <source>隐藏动画</source>
+        <translation>非表示の効果</translation>
+    </message>
+    <message>
+        <source>淡出</source>
+        <translation>フェード</translation>
+    </message>
+    <message>
+        <source>滑动</source>
+        <translation>スライド</translation>
+    </message>
+    <message>
+        <source>无动画</source>
+        <translation>なし</translation>
+    </message>
+    <message>
+        <source>语言</source>
+        <translation>言語</translation>
+    </message>
+    <message>
+        <source>视频轨道</source>
+        <translation>映像トラック</translation>
+    </message>
+    <message>
+        <source>解码与显示</source>
+        <translation>デコードと表示</translation>
+    </message>
+    <message>
+        <source>优先硬件解码</source>
+        <translation>ハードウェアデコードを優先</translation>
+    </message>
+    <message>
+        <source>软件解码</source>
+        <translation>ソフトウェアデコード</translation>
+    </message>
+    <message>
+        <source>硬件解码 · %1</source>
+        <translation>ハードウェアデコード · %1</translation>
+    </message>
+    <message>
+        <source>无视频轨道</source>
+        <translation>映像トラックなし</translation>
+    </message>
+    <message>
+        <source>HDR 转 SDR 色调映射</source>
+        <translation>HDR から SDR へのトーンマッピング</translation>
+    </message>
+    <message>
+        <source>返回内嵌播放</source>
+        <translation>埋め込み再生に戻る</translation>
+    </message>
+    <message>
+        <source>打开原生播放窗口</source>
+        <translation>ネイティブ再生ウィンドウを開く</translation>
+    </message>
+    <message>
+        <source>当前窗口以 SDR 显示。此会话未启用原生视频输出。</source>
+        <translation>現在のウィンドウは SDR 表示です。このセッションではネイティブ映像出力が無効です。</translation>
+    </message>
+    <message>
+        <source>输出传递函数 · %1</source>
+        <translation>出力伝達関数 · %1</translation>
+    </message>
+    <message>
+        <source>原生窗口根据显示器能力选择输出。按 Q 返回。</source>
+        <translation>ディスプレイに合わせて出力します。Q で戻ります。</translation>
+    </message>
+    <message>
+        <source>宽高比</source>
+        <translation>アスペクト比</translation>
+    </message>
+    <message>
+        <source>自定义宽高比</source>
+        <translation>カスタムアスペクト比</translation>
+    </message>
+    <message>
+        <source>自定义，例如 1.85:1</source>
+        <translation>例：1.85:1</translation>
+    </message>
+    <message>
+        <source>裁剪</source>
+        <translation>切り抜き</translation>
+    </message>
+    <message>
+        <source>自定义裁剪</source>
+        <translation>カスタム切り抜き</translation>
+    </message>
+    <message>
+        <source>宽高比或 1280x720+0+0</source>
+        <translation>比率または 1280x720+0+0</translation>
+    </message>
+    <message>
+        <source>框选裁剪区域…</source>
+        <translation>切り抜く範囲を選択…</translation>
+    </message>
+    <message>
+        <source>旋转</source>
+        <translation>回転</translation>
+    </message>
+    <message>
+        <source>播放速度</source>
+        <translation>再生速度</translation>
+    </message>
+    <message>
+        <source>速度</source>
+        <translation>速度</translation>
+    </message>
+    <message>
+        <source>视频均衡器</source>
+        <translation>映像イコライザー</translation>
+    </message>
+    <message>
+        <source>亮度</source>
+        <translation>明るさ</translation>
+    </message>
+    <message>
+        <source>对比度</source>
+        <translation>コントラスト</translation>
+    </message>
+    <message>
+        <source>饱和度</source>
+        <translation>彩度</translation>
+    </message>
+    <message>
+        <source>伽马</source>
+        <translation>ガンマ</translation>
+    </message>
+    <message>
+        <source>色调</source>
+        <translation>色相</translation>
+    </message>
+    <message>
+        <source>音轨</source>
+        <translation>音声トラック</translation>
+    </message>
+    <message>
+        <source>载入外部音轨…</source>
+        <translation>外部音声を読み込む…</translation>
+    </message>
+    <message>
+        <source>音量与同步</source>
+        <translation>音量と同期</translation>
+    </message>
+    <message>
+        <source>音量</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>音频延迟</source>
+        <translation>音声の遅延</translation>
+    </message>
+    <message>
+        <source>音频均衡器</source>
+        <translation>音声イコライザー</translation>
+    </message>
+    <message>
+        <source>%1 Hz 增益</source>
+        <translation>%1 Hz のゲイン</translation>
+    </message>
+    <message>
+        <source>重置均衡器</source>
+        <translation>イコライザーをリセット</translation>
+    </message>
+    <message>
+        <source>主字幕</source>
+        <translation>メイン字幕</translation>
+    </message>
+    <message>
+        <source>优先使用同目录的匹配外挂字幕。没有外挂时，按首选语言选择内封字幕。</source>
+        <translation>同じフォルダの一致する外部字幕を優先します。ない場合は優先言語の内蔵字幕を選択します。</translation>
+    </message>
+    <message>
+        <source>主字幕轨道</source>
+        <translation>メイン字幕トラック</translation>
+    </message>
+    <message>
+        <source>显示主字幕</source>
+        <translation>メイン字幕を表示</translation>
+    </message>
+    <message>
+        <source>在线字幕</source>
+        <translation>オンライン字幕</translation>
+    </message>
+    <message>
+        <source>自动匹配在线字幕</source>
+        <translation>オンライン字幕を自動検索</translation>
+    </message>
+    <message>
+        <source>无合适的本地字幕时，自动匹配仅向射手和迅雷发送视频指纹。</source>
+        <translation>適切なローカル字幕がない場合、射手と迅雷に動画のフィンガープリントのみを送信します。</translation>
+    </message>
+    <message>
+        <source>手动搜索会向射手和迅雷发送视频指纹，并向迅雷发送下方片名。</source>
+        <translation>手動検索では射手と迅雷に動画のフィンガープリントを、迅雷には下記のタイトルも送信します。</translation>
+    </message>
+    <message>
+        <source>在线字幕搜索片名</source>
+        <translation>オンライン字幕の検索タイトル</translation>
+    </message>
+    <message>
+        <source>片名、年份或季集</source>
+        <translation>タイトル、年、シーズンや話数</translation>
+    </message>
+    <message>
+        <source>取消</source>
+        <translation>キャンセル</translation>
+    </message>
+    <message>
+        <source>搜索</source>
+        <translation>検索</translation>
+    </message>
+    <message>
+        <source>在线字幕适用于本地视频和已挂载 SMB 共享中的视频。</source>
+        <translation>ローカルおよびマウント済み SMB 共有の動画で利用できます。</translation>
+    </message>
+    <message>
+        <source>第二字幕</source>
+        <translation>第2字幕</translation>
+    </message>
+    <message>
+        <source>第二字幕轨道</source>
+        <translation>第2字幕トラック</translation>
+    </message>
+    <message>
+        <source>显示第二字幕</source>
+        <translation>第2字幕を表示</translation>
+    </message>
+    <message>
+        <source>载入外部字幕…</source>
+        <translation>外部字幕を読み込む…</translation>
+    </message>
+    <message>
+        <source>位置、大小与同步</source>
+        <translation>位置・サイズ・同期</translation>
+    </message>
+    <message>
+        <source>位置</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>缩放</source>
+        <translation>拡大率</translation>
+    </message>
+    <message>
+        <source>字幕延迟</source>
+        <translation>字幕の遅延</translation>
+    </message>
+    <message>
+        <source>文字样式</source>
+        <translation>文字スタイル</translation>
+    </message>
+    <message>
+        <source>字幕字体</source>
+        <translation>字幕フォント</translation>
+    </message>
+    <message>
+        <source>星光照亮了回家的路。</source>
+        <translation>星明かりが帰り道を照らす。</translation>
+    </message>
+    <message>
+        <source>ASS / SSA 样式</source>
+        <translation>ASS / SSA スタイル</translation>
+    </message>
+    <message>
+        <source>保留原样</source>
+        <translation>元のスタイルを維持</translation>
+    </message>
+    <message>
+        <source>仅替换字体</source>
+        <translation>フォントのみ変更</translation>
+    </message>
+    <message>
+        <source>使用播放器样式</source>
+        <translation>プレーヤーのスタイルを使用</translation>
+    </message>
+    <message>
+        <source>强制使用播放器样式（纯文本）</source>
+        <translation>プレーヤーのスタイルを強制（プレーンテキスト）</translation>
+    </message>
+    <message>
+        <source>行内标签可能指定其他字体。纯文本模式会移除原有的定位和特效。</source>
+        <translation>行内タグで別のフォントが指定される場合があります。プレーンテキストでは元の位置指定と効果が失われます。</translation>
+    </message>
+    <message>
+        <source>字号</source>
+        <translation>文字サイズ</translation>
+    </message>
+    <message>
+        <source>粗体</source>
+        <translation>太字</translation>
+    </message>
+    <message>
+        <source>斜体</source>
+        <translation>斜体</translation>
+    </message>
+    <message>
+        <source>字间距</source>
+        <translation>文字間隔</translation>
+    </message>
+    <message>
+        <source>边缘模糊</source>
+        <translation>輪郭のぼかし</translation>
+    </message>
+    <message>
+        <source>文字颜色</source>
+        <translation>文字色</translation>
+    </message>
+    <message>
+        <source>描边颜色</source>
+        <translation>縁取りの色</translation>
+    </message>
+    <message>
+        <source>描边宽度</source>
+        <translation>縁取りの太さ</translation>
+    </message>
+    <message>
+        <source>阴影颜色</source>
+        <translation>影の色</translation>
+    </message>
+    <message>
+        <source>阴影偏移</source>
+        <translation>影のずれ</translation>
+    </message>
+    <message>
+        <source>适应屏幕</source>
+        <translation>フィット</translation>
+    </message>
+    <message>
+        <source>填满</source>
+        <translation>画面いっぱい</translation>
+    </message>
+    <message>
+        <source>拉伸</source>
+        <translation>引き伸ばす</translation>
+    </message>
+    <message>
+        <source>首选字幕语言</source>
+        <translation>優先する字幕言語</translation>
+    </message>
+    <message>
+        <source>首选音轨语言</source>
+        <translation>優先する音声言語</translation>
+    </message>
+    <message>
+        <source>英语</source>
+        <translation>英語</translation>
+    </message>
+    <message>
+        <source>简体中文</source>
+        <translation>簡体字中国語</translation>
+    </message>
+    <message>
+        <source>普通话</source>
+        <translation>中国語（標準語）</translation>
+    </message>
+    <message>
+        <source>繁体中文</source>
+        <translation>繁体字中国語</translation>
+    </message>
+    <message>
+        <source>粤语</source>
+        <translation>広東語</translation>
+    </message>
+    <message>
+        <source>日语</source>
+        <translation>日本語</translation>
+    </message>
+    <message>
+        <source>韩语</source>
+        <translation>韓国語</translation>
+    </message>
+    <message>
+        <source>法语</source>
+        <translation>フランス語</translation>
+    </message>
+    <message>
+        <source>西班牙语</source>
+        <translation>スペイン語</translation>
+    </message>
+    <message>
+        <source>德语</source>
+        <translation>ドイツ語</translation>
+    </message>
+    <message>
+        <source>应用</source>
+        <translation>適用</translation>
+    </message>
+    <message>
+        <source>重置%1</source>
+        <translation>%1をリセット</translation>
+    </message>
+</context>
+<context>
+    <name>PlaylistPanel</name>
+    <message>
+        <source>播放列表</source>
+        <translation>プレイリスト</translation>
+    </message>
+    <message>
+        <source>章节</source>
+        <translation>チャプター</translation>
+    </message>
+    <message>
+        <source>关闭播放列表</source>
+        <translation>プレイリストを閉じる</translation>
+    </message>
+    <message>
+        <source>播放列表为空</source>
+        <translation>プレイリストは空です</translation>
+    </message>
+    <message>
+        <source>章节 %1</source>
+        <translation>チャプター %1</translation>
+    </message>
+    <message>
+        <source>此媒体没有章节</source>
+        <translation>チャプターはありません</translation>
+    </message>
+    <message>
+        <source>单曲循环</source>
+        <translation>1項目をリピート</translation>
+    </message>
+    <message>
+        <source>列表循环</source>
+        <translation>すべてリピート</translation>
+    </message>
+    <message>
+        <source>关闭循环</source>
+        <translation>リピートなし</translation>
+    </message>
+    <message>
+        <source>关闭随机播放</source>
+        <translation>シャッフルをオフ</translation>
+    </message>
+    <message>
+        <source>开启随机播放</source>
+        <translation>シャッフルをオン</translation>
+    </message>
+    <message>
+        <source>排序播放列表</source>
+        <translation>プレイリストを並べ替える</translation>
+    </message>
+    <message>
+        <source>%1 项</source>
+        <translation>%1 項目</translation>
+    </message>
+    <message>
+        <source>添加到播放列表</source>
+        <translation>プレイリストに追加</translation>
+    </message>
+    <message>
+        <source>移除所选项目</source>
+        <translation>選択項目を削除</translation>
+    </message>
+    <message>
+        <source>清空播放列表</source>
+        <translation>プレイリストを消去</translation>
+    </message>
+    <message>
+        <source>添加文件…</source>
+        <translation>ファイルを追加…</translation>
+    </message>
+    <message>
+        <source>添加网址…</source>
+        <translation>URL を追加…</translation>
+    </message>
+    <message>
+        <source>保存播放列表…</source>
+        <translation>プレイリストを保存…</translation>
+    </message>
+    <message>
+        <source>按名称升序</source>
+        <translation>名前の昇順</translation>
+    </message>
+    <message>
+        <source>按名称降序</source>
+        <translation>名前の降順</translation>
+    </message>
+    <message>
+        <source>播放</source>
+        <translation>再生</translation>
+    </message>
+    <message>
+        <source>设为下一项播放</source>
+        <translation>次に再生</translation>
+    </message>
+    <message>
+        <source>上移</source>
+        <translation>上へ移動</translation>
+    </message>
+    <message>
+        <source>下移</source>
+        <translation>下へ移動</translation>
+    </message>
+    <message>
+        <source>定位当前播放项目</source>
+        <translation>再生中の項目を表示</translation>
+    </message>
+</context>
+<context>
+    <name>VideoItem</name>
+    <message>
+        <source>无法打开 SMB 共享。请先在系统文件管理器中连接该共享，然后重试。</source>
+        <translation>SMB共有を開けませんでした。システムのファイルマネージャーで共有に接続してから、もう一度お試しください。</translation>
+    </message>
+    <message>
+        <source>Could not create the playback engine.</source>
+        <translation>再生エンジンを作成できませんでした。</translation>
+    </message>
+    <message>
+        <source>Could not initialize the playback engine (%1).</source>
+        <translation>再生エンジンを初期化できませんでした（%1）。</translation>
+    </message>
+    <message>
+        <source>Choose a valid media file or URL.</source>
+        <translation>有効なメディアファイルまたはURLを指定してください。</translation>
+    </message>
+    <message>
+        <source>Could not initialize the Vulkan video renderer (%1). Restart with --software.</source>
+        <translation>Vulkan 動画レンダラーを初期化できません（%1）。--software で再起動してください。</translation>
+    </message>
+    <message>
+        <source>Could not initialize the video renderer (%1).</source>
+        <translation>動画レンダラーを初期化できません（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not open the media (%1).</source>
+        <translation>メディアを開けませんでした（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not update the playlist (%1).</source>
+        <translation>プレイリストを更新できません（%1）。</translation>
+    </message>
+    <message>
+        <source>Unknown playback setting (%1).</source>
+        <translation>不明な再生設定です（%1）。</translation>
+    </message>
+    <message>
+        <source>Invalid value for the playback setting %1.</source>
+        <translation>再生設定「%1」の値が無効です。</translation>
+    </message>
+    <message>
+        <source>Online subtitles</source>
+        <translation>オンライン字幕</translation>
+    </message>
+    <message>
+        <source>Unknown video fit mode (%1).</source>
+        <translation>不明な画面の合わせ方です（%1）。</translation>
+    </message>
+    <message>
+        <source>A video frame is required before cropping.</source>
+        <translation>映像が表示されてから切り抜いてください。</translation>
+    </message>
+    <message>
+        <source>The crop rectangle must fit inside the video frame.</source>
+        <translation>切り抜く範囲は映像のフレーム内に収めてください。</translation>
+    </message>
+    <message>
+        <source>The audio equalizer requires ten gain values.</source>
+        <translation>音声イコライザーには10個のゲイン値が必要です。</translation>
+    </message>
+    <message>
+        <source>Audio equalizer gains must be between −24 and 24 dB.</source>
+        <translation>音声イコライザーのゲインは−24〜24 dBの範囲で指定してください。</translation>
+    </message>
+    <message>
+        <source>Choose a valid audio or subtitle file.</source>
+        <translation>有効な音声ファイルまたは字幕ファイルを選択してください。</translation>
+    </message>
+    <message>
+        <source>Could not add the external track (%1).</source>
+        <translation>外部トラックを追加できませんでした（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not apply the playback setting (%1).</source>
+        <translation>再生設定を適用できませんでした（%1）。</translation>
+    </message>
+    <message>
+        <source>Could not play the media (%1).</source>
+        <translation>メディアを再生できませんでした（%1）。</translation>
+    </message>
+    <message>
+        <source>The playback engine stopped.</source>
+        <translation>再生エンジンが停止しました。</translation>
+    </message>
+</context>
+</TS>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Velune</title>
+  <defs>
+    <linearGradient id="rim" x1=".15" y1="0" x2=".85" y2="1">
+      <stop stop-color="#30daff"/><stop offset=".26" stop-color="#1063ec"/>
+      <stop offset=".58" stop-color="#261788"/><stop offset="1" stop-color="#7036e8"/>
+    </linearGradient>
+    <radialGradient id="tile" cx=".48" cy=".5" r=".69">
+      <stop stop-color="#010322"/><stop offset=".62" stop-color="#040635"/>
+      <stop offset=".88" stop-color="#0d0750"/><stop offset="1" stop-color="#22208b"/>
+    </radialGradient>
+    <linearGradient id="moon" x1=".26" y1=".08" x2=".73" y2=".97">
+      <stop stop-color="#7bffff"/><stop offset=".21" stop-color="#00e7f6"/>
+      <stop offset=".45" stop-color="#0579ed"/><stop offset=".71" stop-color="#452dff"/>
+      <stop offset=".87" stop-color="#923aff"/><stop offset="1" stop-color="#ff20d4"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2=".85" y2=".72">
+      <stop stop-color="#04f5ff"/><stop offset=".29" stop-color="#0276d6"/>
+      <stop offset=".57" stop-color="#241dce"/><stop offset=".83" stop-color="#6b83ff"/>
+      <stop offset="1" stop-color="#a2ffff"/>
+    </linearGradient>
+    <linearGradient id="tail" x1=".12" y1=".66" x2=".98" y2=".51">
+      <stop stop-color="#15128e"/><stop offset=".38" stop-color="#5726ea"/>
+      <stop offset=".73" stop-color="#9e46ff"/><stop offset="1" stop-color="#ff23da"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1=".5" x2="1" y2=".5">
+      <stop stop-color="#009cff"/><stop offset=".38" stop-color="#d6ffff"/>
+      <stop offset=".68" stop-color="#00fdff"/><stop offset="1" stop-color="#d39dff"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#defff7"/><stop offset="1" stop-color="#54ffde"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="132" fill="url(#rim)"/>
+  <rect x="14" y="14" width="484" height="484" rx="126" fill="url(#tile)"/>
+  <path fill="url(#moon)" d="M351 81C276 45 171 74 108 146C20 246 48 388 159 442C288 505 472 395 456 247Q455 238 450 247C406 353 267 411 182 328C94 242 179 87 351 81Z"/>
+  <path fill="url(#fold)" d="M350 81C185 85 85 236 182 328C212 357 246 370 287 368C217 387 133 377 89 321C76 227 152 81 350 81Z"/>
+  <path fill="url(#tail)" d="M89 321C141 389 242 399 331 367C398 343 437 304 454 248C449 390 312 469 187 437C135 424 100 369 89 321Z"/>
+  <path fill="#bfffff" opacity=".75" d="M79 209C111 122 205 55 314 70C205 75 148 127 79 209Z"/>
+  <path fill="#efffff" opacity=".7" d="M89 318Q138 365 211 374Q141 338 139 258Q133 307 89 318Z"/>
+  <path fill="none" stroke="url(#glint)" stroke-width="5" stroke-linecap="round" d="M349 80C181 86 98 242 182 328C267 411 406 353 452 248"/>
+  <path fill="#ffbef5" d="M239 454Q380 448 443 322Q387 446 239 454Z"/>
+  <path fill="url(#play)" d="M201 186C201 166 220 156 237 166L343 230Q367 245 343 264L237 331C219 343 201 332 201 314Z"/>
+</svg>

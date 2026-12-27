@@ -1,0 +1,39 @@
+pkgname=velune
+pkgver=0.8.2
+pkgrel=1
+pkgdesc='Multimedia player for Linux built with Qt and libmpv'
+arch=('x86_64')
+url='https://github.com/atlasju/velune'
+license=('GPL-3.0-only')
+depends=(
+  'alsa-lib' 'ffmpeg' 'glib2' 'glibc' 'gvfs-smb' 'hicolor-icon-theme'
+  'lcms2' 'libarchive' 'libass' 'libbluray' 'libdisplay-info' 'libdrm' 'libdvdread'
+  'libgcc' 'libjpeg-turbo' 'libpipewire' 'libplacebo>=7.387.0' 'libpulse' 'libstdc++'
+  'libva' 'libx11' 'libxext' 'libxfixes' 'libxkbcommon' 'libxpresent' 'libxrandr' 'libxss'
+  'luajit' 'qt6-base>=6.11' 'qt6-declarative>=6.11' 'qt6-svg' 'qt6-translations'
+  'uchardet' 'vulkan-icd-loader' 'wayland' 'zimg' 'zlib'
+)
+optdepends=('kio-fuse: Play SMB files dragged from KDE Dolphin via KIO')
+makedepends=('meson' 'patch' 'qt6-shadertools' 'wayland-protocols' 'ffnvcodec-headers' 'vulkan-headers' 'qt6-tools' 'cmake' 'desktop-file-utils' 'ninja' 'pkgconf')
+checkdepends=('dbus' 'mesa' 'xorg-server-xvfb' 'xorg-xauth')
+source=("$pkgname-$pkgver.tar.gz::$url/releases/download/v$pkgver/$pkgname-$pkgver.tar.gz")
+sha256sums=('d29b03568125136615b069ad2409fb41e5c145ec426e8e273d8deb848ba2b40a')
+
+build() {
+  cmake -S "$srcdir/$pkgname-$pkgver" -B "$srcdir/build" -G Ninja \
+    -DVELUNE_VULKAN=ON -DCMAKE_BUILD_TYPE=None \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DBUILD_TESTING=ON
+  cmake --build "$srcdir/build"
+}
+
+check() {
+  ctest --test-dir "$srcdir/build" --output-on-failure --no-tests=error
+}
+
+package() {
+  DESTDIR="$pkgdir" cmake --install "$srcdir/build"
+  desktop-file-validate "$pkgdir/usr/share/applications/$pkgname.desktop"
+  install -Dm644 "$srcdir/$pkgname-$pkgver/LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+  install -Dm644 "$srcdir/$pkgname-$pkgver/NOTICE" "$pkgdir/usr/share/licenses/$pkgname/NOTICE"
+}

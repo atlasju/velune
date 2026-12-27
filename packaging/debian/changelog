@@ -1,0 +1,5 @@
+velune (0.8.2-1~deb13u1) trixie; urgency=medium
+
+  * Package Velune 0.8.2 for Debian 13.
+
+ -- Velune <11212258+atlasju@users.noreply.github.com>  Sun, 27 Dec 2026 00:00:00 +0000

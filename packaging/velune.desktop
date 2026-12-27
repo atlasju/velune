@@ -1,0 +1,20 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Velune
+GenericName=Media Player
+GenericName[zh_CN]=媒体播放器
+GenericName[zh_TW]=媒體播放器
+GenericName[ja]=メディアプレーヤー
+GenericName[ko]=미디어 플레이어
+Comment=Play local media files and network streams
+Comment[zh_CN]=播放本地媒体文件和网络流
+Comment[zh_TW]=播放本機媒體檔案和網路串流
+Comment[ja]=ローカルのメディアファイルやネットワークストリームを再生します
+Comment[ko]=로컬 미디어 파일과 네트워크 스트림을 재생합니다
+Exec=velune %U
+Icon=velune
+Terminal=false
+Categories=AudioVideo;Player;
+MimeType=audio/aac;audio/flac;audio/mp4;audio/mpeg;audio/ogg;audio/opus;audio/wav;audio/x-m4a;audio/x-wav;video/mp2t;video/mp4;video/mpeg;video/ogg;video/quicktime;video/webm;video/x-flv;video/x-matroska;video/x-msvideo;video/x-ms-wmv;
+X-Velune-Version=@PROJECT_VERSION@

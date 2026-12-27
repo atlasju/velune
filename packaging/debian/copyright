@@ -1,0 +1,9 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Velune
+Source: https://github.com/atlasju/velune
+
+Files: *
+Copyright: Velune contributors
+License: GPL-3
+ See /usr/share/common-licenses/GPL-3 for the complete license text.
+ See the packaged NOTICE for attribution and bundled source details.
